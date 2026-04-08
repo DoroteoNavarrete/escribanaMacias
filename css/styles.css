@@ -223,8 +223,9 @@ button {
 }
 
 .navbar__logo img {
-  height: 80px;
+  height: 100px;
   width: auto;
+  max-width: 260px;
   object-fit: contain;
   display: block;
 }
@@ -410,17 +411,16 @@ button {
   position: relative;
   max-width: 420px;
   width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.35);
 }
 
 .hero__image-frame img {
   width: 100%;
   height: auto;
   display: block;
-  object-fit: contain;
-  filter: drop-shadow(0 16px 40px rgba(0,0,0,0.35));
+  object-fit: cover;
 }
 
 /* ════════════════════════════════════════════════════════════
@@ -994,6 +994,7 @@ a.contact-card--facebook:hover .contact-card__icon {
 
 /* ── Row 3: Map ────────────────────────────────────────── */
 .contact__map-row {
+  margin-top: 2rem;
   border-radius: var(--radius-md);
   overflow: hidden;
   height: 420px;
@@ -1041,8 +1042,9 @@ a.contact-card--facebook:hover .contact-card__icon {
 }
 
 .footer__logo-img {
-  height: 90px;
+  height: 110px;
   width: auto;
+  max-width: 260px;
   object-fit: contain;
   display: block;
 }
@@ -1212,7 +1214,7 @@ a.contact-card--facebook:hover .contact-card__icon {
   }
 
   .navbar__logo img {
-    height: 60px;
+    height: 68px;
   }
 
   .navbar__cta {
